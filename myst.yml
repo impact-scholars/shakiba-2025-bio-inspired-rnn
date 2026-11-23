@@ -1,0 +1,43 @@
+version: 1
+
+# Converted from Zenodo record 15313133 (https://zenodo.org/records/15313133).
+project:
+  id: isp-shakiba-2025-bio-inspired-rnn
+  title: "Neuro-constrained Bio-inspired Recurrent Neural Network"
+  doi: 10.5281/zenodo.15313133
+  date: 2025-04-30
+  authors:
+  - name:
+      given: "Mo"
+      family: "Shakiba"
+    affiliations:
+    - "Ferdowsi University of Mashhad"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Rana"
+      family: "Rokni"
+    affiliations:
+    - "Shahid Beheshti University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Mohammad"
+      family: "Mohammadi"
+    affiliations:
+    - "University of Tehran"
+    # roles: from the CRediT sheet
+  # keywords: none on the record; take them from the manuscript
+  github: https://github.com/impact-scholars/shakiba-2025-bio-inspired-rnn
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/MtKEHbEFh-A?feature=shared
+  - file: "ISP2025-BrainGraphers-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/MtKEHbEFh-A?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
