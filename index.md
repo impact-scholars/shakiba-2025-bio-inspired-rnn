@@ -21,15 +21,17 @@ Neural population activity underpins brain function, from sensory processing to 
 
 **Data Preprocessing and Tools:** [The anatomical data](https://www.microns-explorer.org/cortical-mm3#f-coreg) extraction was facilitated by the CAVEclient, a Python library interfacing with the MICrONS dataset, and DataJoint, which streamlined database queries. Neuronal coordinates were converted into a 3D Euclidean space, and synaptic connections were compiled into a connectivity matrix, which constructs a sparse matrix of synaptic weights. This matrix, combined with Euclidean distances between neurons, and the initialization of the bio-inspired weight matrix formed the basis for constraining the RNN. The recurrent weight matrix was initialized using biological constraints derived from the MICrONS dataset. First, lognormally distributed weights were generated. These weights were combined with normalized functional correlation and Spike Time Tiling Coefficient (STTC) matrices ([Figure 1b](#fig-1)). Both matrices were min-max scaled to [0, 1], and element-wise multiplication was applied:
 
-$$
+```{math}
+:enumerated: false
 W_{\text{Bio}} = W_{\text{lognormal}} \odot \operatorname{norm}(\text{corr}) \odot \operatorname{norm}(\text{STTC})
-$$
+```
 
 The weights were scaled to a target mean (0.1), thresholded ($> 0.01$), and adjusted to ensure spectral radius for stability. Pairwise Pearson correlations between neuronal activity traces were computed from the MICrONS functional imaging data (session 6, scan 6, field 2). The matrix was normalized to [0, 1] using min-max scaling. The STTC is a measure used to quantify the level of temporal synchrony between the spike trains of two neurons [@cutts2014]. It is designed to address the problem of biases in firing rates that can affect other measures of synchrony, making it a robust metric in the context of neural firing patterns. For neurons $\boldsymbol{i}$ and $\boldsymbol{j}$, it is defined as:
 
-$$
+```{math}
+:enumerated: false
 \text{STTC}(i, j) = \frac{1}{2} \left( \frac{N^{i}_{\text{overlap}}}{N^{i}_{\text{total}}} + \frac{N^{j}_{\text{overlap}}}{N^{j}_{\text{total}}} \right)
-$$
+```
 
 $N_{\text{overlap}}$ counts spikes that co-occur within a defined temporal window, while $N_{\text{total}}$ represents the total number of spikes for each neuron. The STTC matrix derived from the MICrONS dataset was min-max normalized to the range $[0, 1]$ and combined with a functional correlation constraint to inform the recurrent weight matrix. Both the STTC and correlation matrices were loaded from preprocessed files, normalized, and integrated into the recurrent layer of the spatially embedded RNN (seRNN). To refine connectivity patterns, spatial regularization was applied—penalizing long-distance connections while promoting network communicability. The bio-inspired seRNN was implemented using TensorFlow’s SimpleRNN, with the custom SeRNN regularizer. Neuron coordinates were defined based on their actual soma positions extracted from the MICrONS dataset.
 
