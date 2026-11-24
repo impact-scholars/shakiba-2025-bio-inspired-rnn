@@ -5,6 +5,13 @@ version: 1
 project:
   id: isp-shakiba-2025-bio-inspired-rnn
   title: Neuro-constrained Bio-inspired Recurrent Neural Network
+  # Keywords chosen by the editors: the manuscript and the record have none.
+  keywords:
+  - recurrent neural networks
+  - connectome constraints
+  - MICrONS
+  - mouse visual cortex
+  - NeuroAI
   doi: 10.5281/zenodo.15313133
   date: 2025-04-30
   authors:
