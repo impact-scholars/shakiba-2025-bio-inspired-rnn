@@ -1,31 +1,33 @@
 version: 1
 
-# Converted from Zenodo record 15313133 (https://zenodo.org/records/15313133).
+# Converted from Zenodo record 15313133 (https://zenodo.org/records/15313133): manuscript PDF,
+# figure, public summary, contributors sheet and code.
 project:
   id: isp-shakiba-2025-bio-inspired-rnn
-  title: "Neuro-constrained Bio-inspired Recurrent Neural Network"
+  title: Neuro-constrained Bio-inspired Recurrent Neural Network
   doi: 10.5281/zenodo.15313133
   date: 2025-04-30
   authors:
-  - name:
-      given: "Mo"
-      family: "Shakiba"
+  - name: Mo Shakiba
+    orcid: 0009-0003-4404-7759
+    email: shakibamhosein@gmail.com
+    corresponding: true
     affiliations:
-    - "Ferdowsi University of Mashhad"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Rana"
-      family: "Rokni"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Rana Rokni
     affiliations:
-    - "Shahid Beheshti University"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Mohammad"
-      family: "Mohammadi"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing - original draft, Writing - review & editing]
+  - name: Mohammad Mohammadi
     affiliations:
-    - "University of Tehran"
-    # roles: from the CRediT sheet
-  # keywords: none on the record; take them from the manuscript
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing - original draft]
+  contributors:
+  - name: Nima Dehghani
+    affiliations:
+    - MIT
+    roles: [Supervision]
   github: https://github.com/impact-scholars/shakiba-2025-bio-inspired-rnn
   bibliography:
   - bib.bib
@@ -34,7 +36,7 @@ project:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/MtKEHbEFh-A?feature=shared
-  - file: "ISP2025-BrainGraphers-code.zip"
+  - file: ISP2025-BrainGraphers-code.zip
     title: Code
   options:
     youtube: https://youtu.be/MtKEHbEFh-A?feature=shared
