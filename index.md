@@ -9,6 +9,10 @@ acknowledgements: |
   The authors thank Neuromatch Academy for its support and for providing the necessary resources to support young scholars and conduct this study. They also thank the DataJoint team for their help and guidance.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15313133>.
+:::
+
 Supervision: Nima Dehghani, MIT
 
 # Introduction
