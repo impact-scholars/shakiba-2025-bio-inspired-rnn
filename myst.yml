@@ -1,33 +1,51 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15313133 (https://zenodo.org/records/15313133): manuscript PDF,
+# figure, public summary, contributors sheet and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-shakiba-2025-bio-inspired-rnn
+  title: Neuro-constrained Bio-inspired Recurrent Neural Network
+  # Keywords chosen by the editors: the manuscript and the record have none.
+  keywords:
+  - recurrent neural networks
+  - connectome constraints
+  - MICrONS
+  - mouse visual cortex
+  - NeuroAI
+  doi: 10.5281/zenodo.15313133
+  date: 2025-04-30
+  authors:
+  - name: Mo Shakiba
+    orcid: 0009-0003-4404-7759
+    email: shakibamhosein@gmail.com
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Rana Rokni
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing - original draft, Writing - review & editing]
+  - name: Mohammad Mohammadi
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing - original draft]
+  contributors:
+  - name: Nima Dehghani
+    affiliations:
+    - MIT
+    roles: [Supervision]
   github: https://github.com/impact-scholars/shakiba-2025-bio-inspired-rnn
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/MtKEHbEFh-A?feature=shared
+  - file: ISP2025-BrainGraphers-code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/MtKEHbEFh-A?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
